@@ -809,3 +809,313 @@ h1, h2, h3 {
         height: 300px;
     }
 }
+
+/* Donations Page Styles */
+.donations-section {
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.donations-hero {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.donations-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.donations-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-dark);
+    opacity: 0.9;
+}
+
+.payment-methods {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+}
+
+.payment-card {
+    background-color: var(--card-beige);
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    width: 220px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--text-dark);
+    border: 2px solid transparent;
+}
+
+.payment-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border-color: var(--text-dark);
+}
+
+.payment-card i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.payment-card span {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.bank-details-container {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.bank-info-box {
+    background-color: #f5f5f5;
+    padding: 3rem;
+    border-radius: 20px;
+    flex: 1;
+    max-width: 500px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.bank-info-text {
+    margin-bottom: 2.5rem;
+}
+
+.bank-info-text p {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.btn-donate-now {
+    width: 100%;
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 1rem;
+    background-color: var(--dark-orange);
+    border-color: var(--dark-orange);
+    color: var(--text-light);
+}
+
+.btn-donate-now:hover {
+    background-color: var(--text-dark);
+    border-color: var(--text-dark);
+    color: var(--text-light);
+}
+
+.bank-image-box {
+    flex: 1;
+    max-width: 500px;
+}
+
+.bank-image-box img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .bank-details-container {
+        flex-direction: column;
+    }
+}
+
+/* Animal Detail Page Styles */
+.detail-section {
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.detail-container {
+    background-color: #f5f5f5; /* Light grey container */
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.back-link {
+    display: inline-block;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 2rem;
+    transition: var(--transition);
+}
+
+.back-link:hover {
+    color: var(--dark-orange);
+}
+
+.back-link i {
+    margin-right: 0.5rem;
+}
+
+.profile-layout {
+    display: flex;
+    gap: 4rem;
+    margin-bottom: 4rem;
+}
+
+.profile-gallery {
+    flex: 1;
+    max-width: 500px;
+}
+
+.main-image-container {
+    margin-bottom: 1rem;
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: block;
+}
+
+.thumbnail-gallery {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+}
+
+.thumbnail-image {
+    width: calc(33.333% - 0.66rem);
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: var(--transition);
+}
+
+.thumbnail-image:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.profile-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.profile-title {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.profile-subtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.profile-features {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.profile-features li {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    display: flex;
+    align-items: center;
+}
+
+.profile-features li i {
+    color: var(--dark-orange);
+    margin-right: 1rem;
+    font-size: 1.2rem;
+    width: 20px;
+    text-align: center;
+}
+
+.description-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.description-text {
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.btn-adopt-now {
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 1rem 2rem;
+    background-color: var(--dark-orange);
+    border-color: var(--dark-orange);
+    color: var(--text-light);
+    align-self: flex-start;
+}
+
+.btn-adopt-now:hover {
+    background-color: var(--text-dark);
+    border-color: var(--text-dark);
+    color: var(--text-light);
+}
+
+.additional-info-section {
+    border-top: 1px solid rgba(0,0,0,0.1);
+    padding-top: 3rem;
+}
+
+.additional-info-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+.additional-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.info-column p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.info-column p strong {
+    margin-right: 0.5rem;
+}
+
+@media (max-width: 900px) {
+    .profile-layout {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .profile-gallery {
+        max-width: 100%;
+    }
+    
+    .additional-info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .btn-adopt-now {
+        align-self: stretch;
+    }
+}
