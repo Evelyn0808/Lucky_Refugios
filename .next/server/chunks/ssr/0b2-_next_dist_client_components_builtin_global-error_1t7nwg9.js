@@ -1,0 +1,3 @@
+module.exports=[65346,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(32428);a.n(d("[project]/Desktop/Aplicacion Lucky/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},41517,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(32428);a.n(d("[project]/Desktop/Aplicacion Lucky/node_modules/next/dist/client/components/builtin/global-error.js"))},62180,a=>{"use strict";a.i(65346);var b=a.i(41517);a.n(b)},38825,a=>{a.n(a.i(62180))}];
+
+//# sourceMappingURL=0b2-_next_dist_client_components_builtin_global-error_1t7nwg9.js.map

@@ -1,0 +1,12 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__02ag4q5._.js")
+R.c("server/chunks/ssr/0b2-_next_dist_esm_build_templates_app-page_0g_ugfc.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1qv9l9-._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1ztfc7a._.js")
+R.c("server/chunks/ssr/Desktop_Aplicacion Lucky_app_layout_tsx_1top3gv._.js")
+R.c("server/chunks/ssr/0b2-_next_dist_client_components_1685sch._.js")
+R.c("server/chunks/ssr/0b2-_next_dist_client_components_builtin_forbidden_0qngzx9.js")
+R.c("server/chunks/ssr/0b2-_next_dist_client_components_builtin_unauthorized_1nvuz6l.js")
+R.c("server/chunks/ssr/0im4_Aplicacion Lucky__next-internal_server_app__not-found_page_actions_05p_17w.js")
+R.m(86944)
+module.exports=R.m(86944).exports

@@ -1,0 +1,77 @@
+:root {
+  /* Colors */
+  --color-primary: #FF7B54;
+  --color-primary-hover: #E56A47;
+  --color-bg-light: #F9F9F9;
+  --color-bg-white: #FFFFFF;
+  --color-text-main: #333333;
+  --color-text-muted: #666666;
+  
+  /* Borders & Shadows */
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.06);
+  
+  /* Typography */
+  --font-main: 'Outfit', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-secondary {
+  background-color: var(--color-bg-white);
+  color: var(--color-text-main);
+  padding: 10px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.btn-secondary:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+.login-image-container { display: none; }
+@media (min-width: 768px) { .login-image-container { display: block; } }

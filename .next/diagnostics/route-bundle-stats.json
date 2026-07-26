@@ -1,0 +1,57 @@
+[
+  {
+    "route": "/register",
+    "firstLoadUncompressedJsBytes": 523457,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\37pi8mwxhc6s0.js",
+      ".next\\static\\chunks\\3ipcx6ipy-hog.js",
+      ".next\\static\\chunks\\111eupnaznfi6.js",
+      ".next\\static\\chunks\\0ktliek505qsd.js",
+      ".next\\static\\chunks\\19wk_xo3161p5.js",
+      ".next\\static\\chunks\\37qs1u3l9wk-7.js",
+      ".next\\static\\chunks\\0dgzaicl_wufu.js",
+      ".next\\static\\chunks\\turbopack-38u_g32-honb8.js"
+    ]
+  },
+  {
+    "route": "/login",
+    "firstLoadUncompressedJsBytes": 523437,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\37pi8mwxhc6s0.js",
+      ".next\\static\\chunks\\3ipcx6ipy-hog.js",
+      ".next\\static\\chunks\\27kvh2_ebaew0.js",
+      ".next\\static\\chunks\\0ktliek505qsd.js",
+      ".next\\static\\chunks\\19wk_xo3161p5.js",
+      ".next\\static\\chunks\\37qs1u3l9wk-7.js",
+      ".next\\static\\chunks\\0dgzaicl_wufu.js",
+      ".next\\static\\chunks\\turbopack-38u_g32-honb8.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 520639,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\37pi8mwxhc6s0.js",
+      ".next\\static\\chunks\\3ipcx6ipy-hog.js",
+      ".next\\static\\chunks\\1lbvobhvbz3lm.js",
+      ".next\\static\\chunks\\0ktliek505qsd.js",
+      ".next\\static\\chunks\\19wk_xo3161p5.js",
+      ".next\\static\\chunks\\37qs1u3l9wk-7.js",
+      ".next\\static\\chunks\\0dgzaicl_wufu.js",
+      ".next\\static\\chunks\\turbopack-38u_g32-honb8.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 514812,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\37pi8mwxhc6s0.js",
+      ".next\\static\\chunks\\3ipcx6ipy-hog.js",
+      ".next\\static\\chunks\\0ktliek505qsd.js",
+      ".next\\static\\chunks\\19wk_xo3161p5.js",
+      ".next\\static\\chunks\\37qs1u3l9wk-7.js",
+      ".next\\static\\chunks\\0dgzaicl_wufu.js",
+      ".next\\static\\chunks\\turbopack-38u_g32-honb8.js"
+    ]
+  }
+]
